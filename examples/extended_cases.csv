@@ -1,0 +1,7 @@
+name,demand,capacity,latency,risk,weight,score,decision,reason
+baseline,63,86,16,13,6,138,review,observability baseline scenario exercises the review path for bounded failure handling
+pressure,79,73,28,21,11,115,review,observability pressure scenario exercises the review path for bounded failure handling
+surge,100,99,18,15,14,257,accept,observability surge scenario keeps the local fixture within the modeled acceptance band
+degraded,73,60,37,27,8,18,review,observability degraded scenario exercises the review path for bounded failure handling
+recovery,93,101,16,13,10,237,accept,observability recovery scenario keeps the local fixture within the modeled acceptance band
+boundary,75,85,23,19,8,123,review,observability boundary scenario exercises the review path for bounded failure handling
