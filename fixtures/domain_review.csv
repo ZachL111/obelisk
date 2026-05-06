@@ -1,0 +1,6 @@
+name,focus,signal,slack,drag,confidence,score,lane
+baseline,span volume,71,22,26,81,167,ship
+stress,latency skew,72,33,31,54,138,watch
+edge,signal loss,80,44,22,84,222,ship
+recovery,incident shape,53,49,27,54,128,watch
+stale,span volume,62,34,17,84,191,ship

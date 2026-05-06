@@ -1,0 +1,73 @@
+{
+  "repo": "obelisk",
+  "language": "Python",
+  "category": "Observability",
+  "goal": "Build local trace reducers with span joins, service maps, and incident slices.",
+  "review_model": {
+    "terms": [
+      "span volume",
+      "latency skew",
+      "signal loss",
+      "incident shape"
+    ],
+    "lanes": [
+      "ship",
+      "watch",
+      "hold"
+    ],
+    "score": "signal * 2 + slack + confidence - drag * 3",
+    "purpose": "surface the domain-specific cases that need the most careful review"
+  },
+  "cases": [
+    {
+      "name": "baseline",
+      "focus": "span volume",
+      "signal": 71,
+      "slack": 22,
+      "drag": 26,
+      "confidence": 81,
+      "score": 167,
+      "lane": "ship"
+    },
+    {
+      "name": "stress",
+      "focus": "latency skew",
+      "signal": 72,
+      "slack": 33,
+      "drag": 31,
+      "confidence": 54,
+      "score": 138,
+      "lane": "watch"
+    },
+    {
+      "name": "edge",
+      "focus": "signal loss",
+      "signal": 80,
+      "slack": 44,
+      "drag": 22,
+      "confidence": 84,
+      "score": 222,
+      "lane": "ship"
+    },
+    {
+      "name": "recovery",
+      "focus": "incident shape",
+      "signal": 53,
+      "slack": 49,
+      "drag": 27,
+      "confidence": 54,
+      "score": 128,
+      "lane": "watch"
+    },
+    {
+      "name": "stale",
+      "focus": "span volume",
+      "signal": 62,
+      "slack": 34,
+      "drag": 17,
+      "confidence": 84,
+      "score": 191,
+      "lane": "ship"
+    }
+  ]
+}
